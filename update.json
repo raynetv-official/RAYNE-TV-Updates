@@ -2,18 +2,6 @@
   "versionCode": 25,
   "versionName": "2.3.0",
   "apkUrl": "https://raw.githubusercontent.com/raynetv-official/RAYNE-TV-Updates/refs/heads/main/app-release.apk",
-  "releaseNotes": "RAYNE TV – What's New
-
-Google TV Remote Control Improvements
-- Improved remote control navigation on Google TV.
-- Added smoother LEFT and RIGHT navigation between Home Screen tiles.
-- Improved focus highlighting for easier selection.
-- Enhanced OK/SELECT button support to open selected sections.
-- Improved BACK button navigation for a better user experience.
-
-Improvements
-- Improved overall navigation.
-- Better compatibility with Google TV remote controls.
-- Minor stability and performance improvements.",
+  "releaseNotes": "Improved Google TV remote navigation, LEFT/RIGHT focus movement, tile selection, and BACK button support.",
   "mandatory": true
 }
