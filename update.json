@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.3.2",
+  "versionCode": 34,
+  "versionName": "2.3.5",
   "apkUrl": "https://raw.githubusercontent.com/raynetv-official/RAYNE-TV-Updates/refs/heads/main/app-release.apk",
   "releaseNotes": "Bug fixes and performance improvements.",
   "mandatory": true
