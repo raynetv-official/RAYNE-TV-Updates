@@ -1,7 +1,7 @@
 {
   "versionCode": 36,
   "versionName": "2.3.6",
-  "apkUrl": "https://pub-2c913d494f27460fa5f638e6e9ac1e52.r2.dev/app-release.apk",
+  "apkUrl": "https://rayne-tv-apk.rayneiptv.workers.dev/app-release.apk",
   "releaseNotes": "Bug fixes and performance improvements.",
   "mandatory": true
 }
